@@ -1,0 +1,17 @@
+[package]
+name = "js"
+version = "0.1.0"
+#[package]
+
+[defines]
+DEBUG = false
+#[defines]
+
+[build]
+name = "js"
+target = "x86_64-linux-gnuc"
+profile = "c4"
+input = "src/lib.c4"
+output = "libjs.a"
+library = true
+#[build]
